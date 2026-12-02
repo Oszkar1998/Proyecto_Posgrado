@@ -896,7 +896,7 @@ def generar_acta(pdf, No_cuenta_str, Plan_estudios, clave_str, Nomb_alu, program
         pdf.write_html(parrafo_html)
 
         pdf.ln(5)
-    elif modalidad == "Tesina" or modalidad == "Tesis" or modalidad == "Informe de Trabajo de Investigación"or modalidad == "Reporte de Estancia Industrial o Empresarial":
+    elif modalidad == "Tesina" or modalidad == "Tesis" or modalidad == "Informe de Trabajo de Investigación"or modalidad == "Reporte de Estancia Industrial o Empresarial" or modalidad == "Artículo de Investigación":
         
         if len(sexoTutor) == 1:
             parrafo_html = (
